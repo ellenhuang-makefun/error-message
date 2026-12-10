@@ -1,9 +1,9 @@
 import os
 
 PARTS = []
-PARTS.append("ERR_SHEET_0x04: fourth corner secured; ")
-PARTS.append("first corner has quietly ")
-PARTS.append("resigned.")
+PARTS.append("ERR_CART_0x03: three wheels chose aisle four; ")
+PARTS.append("the fourth is improvising ")
+PARTS.append("jazz.")
 
 
 def main():
