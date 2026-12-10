@@ -1,9 +1,9 @@
 import os
 
 PARTS = []
-PARTS.append("ERR_PEN_0x01: test scribble approved; ")
-PARTS.append("signature on the actual form ")
-PARTS.append("declined.")
+PARTS.append("ERR_SHEET_0x04: fourth corner secured; ")
+PARTS.append("first corner has quietly ")
+PARTS.append("resigned.")
 
 
 def main():
