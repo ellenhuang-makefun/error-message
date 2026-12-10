@@ -1,9 +1,9 @@
 import os
 
 PARTS = []
-PARTS.append("ERR_USB_0x03: after failing both ways, ")
-PARTS.append("the plug worked on attempt three, ")
-PARTS.append("which was attempt one.")
+PARTS.append("ERR_PEN_0x01: test scribble approved; ")
+PARTS.append("signature on the actual form ")
+PARTS.append("declined.")
 
 
 def main():
